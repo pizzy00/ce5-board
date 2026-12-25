@@ -1,6 +1,6 @@
 # CE-5 BEACON — TRAVELLERS BOARD
 
-Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25 06:29 UTC
+Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25 06:38 UTC
 
 ## LEADERS — LIGHT-YEARS ALL TOLD
 
@@ -9,7 +9,7 @@ Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25
 | 1 | SOLO TRAVELER | 8 | 12.7M LY | 2.5M LY | 2026-09-04 05:39 UTC |
 | 2 | POLARIS SEEKER 33 | 11 | 5.1M LY | 2.5M LY | 2026-08-31 02:45 UTC |
 | 3 | SOLAR STARGAZER 12 | 2 | 5.1M LY | 2.5M LY | 2026-09-02 12:44 UTC |
-| 4 | NORDIC SIGNAL 48 | 10 | 2.5M LY | 2.5M LY | 2026-10-29 01:11 UTC |
+| 4 | NORDIC SIGNAL 48 | 11 | 2.5M LY | 2.5M LY | 2026-12-25 06:37 UTC |
 | 5 | MANTID DRIFTER 49 | 6 | 2.5M LY | 2.5M LY | 2026-08-30 01:57 UTC |
 | 6 | ELITE DANGEROUS | 9 | 2.5M LY | 2.5M LY | 2026-09-03 04:50 UTC |
 | 7 | VEGAN DRIFTER 37 | 3 | 2.5M LY | 2.5M LY | 2026-09-02 00:09 UTC |
@@ -56,14 +56,15 @@ Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25
 | 48 | TALL WHITE PILOT 91 | 1 | 0 LY | 0 LY | 2026-09-02 03:18 UTC |
 | 49 | NORDIC GHOST 32 | 1 | 0 LY | 0 LY | 2026-09-01 13:02 UTC |
 
-**SEEN BY 504 DEVICE-DAYS ALL TOLD** (one count per device per day)
+**SEEN BY 506 DEVICE-DAYS ALL TOLD** (one count per device per day)
 
-**CONSOLES BY LANGUAGE** · EN 386 · FR 10 · PT 9 · RU 8 · ZH 7 · ES 4 · DE 2
+**CONSOLES BY LANGUAGE** · EN 388 · FR 10 · PT 9 · RU 8 · ZH 7 · ES 4 · DE 2
 
 ## THE LAST 100 TRIPS
 
 | WHEN | CALL-SIGN | WENT TO | LIGHT-YEARS |
 |---|---|---|---|
+| 2026-12-25 06:37 UTC | NORDIC SIGNAL 48 | SIRIUS | 8.6 LY |
 | 2026-11-05 13:36 UTC | ZETA GHOST 77 | ALPHA CENTAURI B | 4.37 LY |
 | 2026-11-05 13:34 UTC | ZETA GHOST 77 | PROCYON | 11.5 LY |
 | 2026-11-04 12:02 UTC | POLARIS LISTENER 62 | BERMUDA TRIANGLE | 0 LY |
@@ -163,7 +164,6 @@ Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25
 | 2026-08-28 21:27 UTC | ORION DRIFTER 87 | ANDROMEDA | 2.5M LY |
 | 2026-08-28 21:23 UTC | POLARIS SEEKER 33 | SIRIUS | 8.6 LY |
 | 2026-08-28 21:20 UTC | POLARIS SEEKER 33 | SIRIUS | 8.6 LY |
-| 2026-08-28 21:18 UTC | ORION DRIFTER 87 | PLEIADES · TAYGETA | 444 LY |
 
 ## IDEAS FROM TRAVELLERS
 

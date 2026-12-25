@@ -1,6 +1,6 @@
 # CE-5 BEACON — TRAVELLERS BOARD
 
-Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-11-11 04:21 UTC
+Who went where, from https://pizzy00.github.io/ce5-beacon/ · updated 2026-12-25 06:29 UTC
 
 ## LEADERS — LIGHT-YEARS ALL TOLD
 
